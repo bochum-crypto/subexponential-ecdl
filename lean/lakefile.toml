@@ -1,0 +1,19 @@
+name = "ecdlog"
+defaultTargets = ["ECDLog"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+# Keep in sync with lean-toolchain: Mathlib tag = Lean version.
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "ECDLog"
+moreLeanArgs = ["--memory=8192"]
